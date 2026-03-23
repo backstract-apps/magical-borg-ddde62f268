@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: magical-borg-ddde62f268-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: magical-borg-ddde62f268
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
